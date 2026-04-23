@@ -32,7 +32,6 @@ install:
 	sudo cp -rf build-output/nemo-autorun-software   /usr/bin/nemo-autorun-software
 	sudo cp -rf build-output/nemo-connect-server     /usr/bin/nemo-connect-server
 	sudo cp -rf build-output/nemo-open-with          /usr/bin/nemo-open-with
-	sudo cp -rf build-output/nemo-extensions-list    /usr/lib/x86_64-linux-gnu/nemo/nemo-extensions-list
 	sudo cp -rf libnemo-private/org.nemo.gschema.xml /usr/share/glib-2.0/schemas/
 	sudo glib-compile-schemas /usr/share/glib-2.0/schemas/
 
